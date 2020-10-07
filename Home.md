@@ -1,1 +1,1 @@
-Welcome to the ProvenceECS wiki!
+![](http://meglobot.com/images/ProvenceLogoConcept.png =50x50)
